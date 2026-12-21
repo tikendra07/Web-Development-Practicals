@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#69e0d0"/><stop offset="1" stop-color="#647ee8"/></linearGradient><linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#243b72"/><stop offset="1" stop-color="#101a35"/></linearGradient></defs>
+<rect width="720" height="520" rx="34" fill="url(#bg)"/>
+<circle cx="590" cy="95" r="54" fill="#fff" opacity=".18"/><circle cx="105" cy="410" r="78" fill="#fff" opacity=".14"/>
+<rect x="85" y="65" width="550" height="390" rx="28" fill="url(#card)" stroke="#fff" stroke-opacity=".45" stroke-width="3"/>
+<path d="M130 135h460" stroke="#69e0d0" stroke-width="5" stroke-linecap="round"/>
+<text x="360" y="195" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#69e0d0" letter-spacing="4">RUNGTA INTERNATIONAL SKILLS UNIVERSITY</text>
+<text x="360" y="285" text-anchor="middle" font-family="Arial,sans-serif" font-size="62" font-weight="800" fill="#fff">TECH NOVA</text>
+<text x="360" y="345" text-anchor="middle" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#69e0d0">2027</text>
+<text x="360" y="397" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" fill="#d9e1f4" letter-spacing="5">BEYOND TECH</text>
+</svg>

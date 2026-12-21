@@ -1,0 +1,125 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #172033;
+    background: #f7f9fc;
+    line-height: 1.6;
+}
+
+.site-header { background: #101a35; color: white; }
+
+.navbar {
+    max-width: 1100px;
+    margin: auto;
+    padding: 18px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    color: white;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: 800;
+}
+
+.university-logo { display: block; width: min(100%, 590px); height: auto; max-height: 72px; object-fit: contain; object-position: left center; }
+
+.nav-links { display: flex; gap: 24px; }
+.nav-links a { color: #e4e9f6; text-decoration: none; }
+.nav-links a:hover { color: #69e0d0; }
+
+.hero {
+    min-height: 500px;
+    padding: 65px max(7%, calc((100% - 1100px) / 2));
+    background: linear-gradient(120deg, #101a35, #244879);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.hero-content { max-width: 560px; }
+.eyebrow {
+    color: #0b998c;
+    font-size: .8rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+.hero .eyebrow { color: #69e0d0; }
+.hero h1 { font-size: clamp(3rem, 7vw, 5rem); line-height: 1.02; margin-bottom: 8px; }
+.hero h1 span { color: #69e0d0; }
+.tagline { color: #69e0d0; font-size: 1.25rem; font-weight: 800; letter-spacing: 5px; margin: 12px 0; }
+.hero-description { color: #d9e1f4; max-width: 480px; margin-bottom: 20px; }
+.hero-meta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 25px; }
+.hero-meta span { border: 1px solid #69e0d0; border-radius: 20px; padding: 6px 13px; color: #eafffc; }
+.hero-image { width: min(42%, 390px); height: auto; }
+
+.primary-button, .secondary-button {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 700;
+}
+.primary-button { background: #69e0d0; color: #101a35; }
+.primary-button:hover { background: #a1f1e7; }
+
+.section { max-width: 1000px; margin: auto; padding: 75px 24px; text-align: center; }
+.section h2 { font-size: 2.2rem; margin-bottom: 12px; }
+.section-intro { max-width: 680px; margin: 0 auto 32px; color: #647087; }
+
+.info-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 30px; }
+.info-card, .contact-card {
+    background: white;
+    padding: 25px 18px;
+    border: 1px solid #e5e9f2;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(25, 42, 75, .05);
+}
+.info-icon { font-size: 2rem; }
+.info-card h3 { margin: 8px 0 4px; }
+.info-card p, .contact-section > p { color: #647087; }
+
+.schedule-section { max-width: none; background: #edf2fb; }
+.schedule-list { max-width: 720px; margin: 30px auto 0; text-align: left; }
+.schedule-item {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    background: white;
+    border-left: 4px solid #12a99a;
+    border-radius: 8px;
+    padding: 17px 20px;
+    margin-bottom: 12px;
+}
+.schedule-item time { min-width: 105px; color: #087f76; font-weight: 800; }
+.schedule-item p { color: #647087; }
+
+.contact-card { max-width: 560px; margin: 28px auto 22px; text-align: left; }
+.contact-card p { margin: 8px 0; overflow-wrap: anywhere; }
+.contact-card a { color: #087f76; }
+.secondary-button { border: 2px solid #087f76; color: #087f76; }
+.secondary-button:hover { background: #087f76; color: white; }
+
+footer { background: #101a35; color: #d9e1f4; text-align: center; padding: 20px; font-size: .9rem; }
+
+@media (max-width: 700px) {
+    .navbar { flex-direction: column; gap: 12px; }\n    .university-logo { max-width: min(100%, 500px); object-position: center; }
+    .nav-links { gap: 16px; flex-wrap: wrap; justify-content: center; }
+    .hero { flex-direction: column; text-align: center; padding: 55px 24px; }
+    .hero-image { width: min(80%, 300px); }
+    .hero-meta { justify-content: center; }
+    .info-grid { grid-template-columns: 1fr; }
+    .schedule-item { gap: 12px; flex-direction: column; }
+}
