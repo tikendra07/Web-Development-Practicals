@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Nova 2027 - Event Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <p class="college-name">Rungta International Skills University</p>
+            <h1>Tech Nova 2027</h1>
+            <p class="tagline">Beyond Tech</p>
+            <p class="description">
+                Register for Tech Nova 2027, a college event featuring
+                technical activities, cultural performances and innovation.
+                Join us on 15 January 2027 at the College Auditorium, Bhilai.
+            </p>
+        </header>
+
+        <form action="#" method="post">
+            <h2>Event Registration Form</h2>
+
+            <div class="form-group">
+                <label for="name">Participant Name</label>
+                <input type="text" id="name" name="participant_name"
+                       placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email"
+                       placeholder="example@email.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="Enter 10-digit phone number"
+                       pattern="[0-9]{10}" title="Enter a 10-digit phone number"
+                       maxlength="10" required>
+            </div>
+
+            <div class="form-group">
+                <label for="dob">Date of Birth</label>
+                <input type="date" id="dob" name="date_of_birth" required>
+            </div>
+
+            <div class="form-group">
+                <label for="category">Event Category</label>
+                <select id="category" name="event_category" required>
+                    <option value="">-- Select an event category --</option>
+                    <option value="technical">Technical Events</option>
+                    <option value="cultural">Cultural Events</option>
+                    <option value="quiz">Quiz Competition</option>
+                    <option value="project">Project Showcase</option>
+                </select>
+            </div>
+
+            <div class="terms">
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">
+                    I accept the event terms and conditions.
+                </label>
+            </div>
+
+            <div class="button-group">
+                <button type="submit">Submit</button>
+                <button type="reset" class="reset-button">Reset</button>
+            </div>
+        </form>
+
+        <footer>
+            <p>© 2027 Tech Nova | Rungta International Skills University</p>
+        </footer>
+    </div>
+
+</body>
+</html>
