@@ -1,6 +1,9 @@
 # Practical 3 – Unit 3
 ## CSS Design a Responsive College Course Page
 
+- **Developer:** Tikendra Vishwakarma
+- **ERP:** RU-26-02474
+
 ### Aim
 To design a responsive college course webpage using HTML and external CSS.
 
